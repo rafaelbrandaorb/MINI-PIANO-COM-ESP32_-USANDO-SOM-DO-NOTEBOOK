@@ -72,7 +72,7 @@ A melodia original de *Asa Branca* em Dó maior utiliza notas acima de Lá (como
 ## 📁 Estrutura do Repositório
 
 ```text
-├── esp32_piano_serial.ino   # Código para gravar no ESP32
-├── piano_asa_branca.py      # Script Python para tocar áudio no Windows
+├── mini_piano_6_bot.ino   # Código para gravar no ESP32
+├──serial_buzzer.py      # Script Python para tocar áudio no Windows
 └── README.md                # Documentação do projeto
 ```
